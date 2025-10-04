@@ -1,0 +1,6 @@
+sentence = input("Enter a sentence you want to get sorted in alphabetic order: ")
+words = sentence.split()
+words.sort()
+sorted_sentence = " ".join(words)
+print("Sorted sentence in alphabetical order:")
+print(sorted_sentence)
